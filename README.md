@@ -10,6 +10,4 @@ Author: Beck DeAvila
 3. Run: python3 capstone_beck.py
 
 ## AI Disclosure
-ChatGPT was used to assist with Python code, data cleaning,
-debugging, chart creation, organizing findings, and preparing
-the video script and report wording.
+ChatGPT was used to assist with Python code and debugging my data
